@@ -39,9 +39,13 @@
 **AutoJump Fix** is a Client-side mod that grants auto-jumping a second life by fixing annoying issues, such as auto-jumping too late and causing you to lose your sprint, or making you jump when you scrape the corner of a block.
 
 ### Showcase
-[Video Showcase](https://www.youtube.com/watch?v=C3_ywpOZj28)
+[^player]: player
+<b></b><iframe width="100%" height="480" src="https://www.youtube.com/embed/C3_ywpOZj28" title="player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
 
 <img src="https://github.com/ZipeStudio/autojump-fix/blob/master/assets/showcase.gif?raw=true" width="100%" alt="showcase">
+
+[^player-end]: player
+<b></b></iframe>
 
 !["Support" Title](https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/ZSsupport.png?raw=true)
 
