@@ -1,5 +1,4 @@
-v1.0.6:
+v1.0.7:
 ### Changes
-- Ported to 26.3 (Fabric and NeoForge)
-### Fixes
-- Fixed auto-jump triggering on stairs and slabs instead of stepping up
+- Ported to 26.4
+- Dropped support for some versions

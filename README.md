@@ -2,31 +2,31 @@
   <tr>
     <td style="width: 124px; vertical-align: top; text-align: center;">
       <div style="display: flex; justify-content: center; align-items: center;">
-        <img src="https://raw.githubusercontent.com/ZipeStudio/Vault/refs/heads/main/design/mods/main/zipestudio.png" title="It's me">
+        <img src="https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/zipestudio.png?raw=true" title="It's me">
       </div>
     </td>
     <td style="vertical-align: top;">
       <div style="display: flex; flex-direction: column;">
         <div style="display: flex;">
-          <a href="https://github.com/ZipeStudio/AutoJump-Fix">
-            <img src="https://raw.githubusercontent.com/ZipeStudio/Vault/refs/heads/main/design/mods/main/github.png" title="Github page">
+          <a href="https://github.com/ZipeStudio/autojump-fix">
+            <img src="https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/github.png?raw=true" title="Github page">
           </a>
           <a href="https://modrinth.com/mod/autojump-fix">
-            <img src="https://raw.githubusercontent.com/ZipeStudio/Vault/refs/heads/main/design/mods/main/modrinth.png" title="Modrinth page">
+            <img src="https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/modrinth.png?raw=true" title="Modrinth page">
           </a>
           <a href="https://www.curseforge.com/minecraft/mc-mods/autojump-fix">
-            <img src="https://raw.githubusercontent.com/ZipeStudio/Vault/refs/heads/main/design/mods/main/curseforge.png" title="CurseForge page">
+            <img src="https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/curseforge.png?raw=true" title="CurseForge page">
           </a>
         </div>
         <div style="display: flex;">
           <a href="https://discord.com/invite/XmGF7rkkuY">
-            <img src="https://raw.githubusercontent.com/ZipeStudio/Vault/refs/heads/main/design/mods/main/discord.png" title="Discord account">
+            <img src="https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/discord.png?raw=true" title="Discord account">
           </a>
           <a href="https://t.me/zipeleaf">
-            <img src="https://raw.githubusercontent.com/ZipeStudio/Vault/refs/heads/main/design/mods/main/telegram.png" title="Telegram channel">
+            <img src="https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/telegram.png?raw=true" title="Telegram channel">
           </a>
           <a href="https://www.patreon.com/cw/ZipeStudio/membership">
-            <img src="https://raw.githubusercontent.com/ZipeStudio/Vault/refs/heads/main/design/mods/main/support.png" title="Support me (thx)">
+            <img src="https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/support.png?raw=true" title="Support me (thx)">
           </a>
         </div>
       </div>
@@ -38,9 +38,10 @@
 
 **AutoJump Fix** is a Client-side mod that grants auto-jumping a second life by fixing annoying issues, such as auto-jumping too late and causing you to lose your sprint, or making you jump when you scrape the corner of a block.
 
-# [Video Showcase](https://www.youtube.com/watch?v=C3_ywpOZj28)
+### Showcase
+[Video Showcase](https://www.youtube.com/watch?v=C3_ywpOZj28)
 
-!["AutoJump Fix banner"](https://raw.githubusercontent.com/ZipeStudio/AutoJumpFix/refs/heads/master/assets/showcase.gif)
+<img src="https://github.com/ZipeStudio/autojump-fix/blob/master/assets/showcase.gif?raw=true" width="100%" alt="showcase">
 
 !["Support" Title](https://github.com/ZipeStudio/Vault/blob/main/design/mods/main/ZSsupport.png?raw=true)
 
@@ -60,4 +61,4 @@ Yeah, you got it right. Just by advertising, you will support the mod and the cr
 
 The license terms for this project are defined in the [LICENSE](https://github.com/ZipeStudio/autojump-fix/blob/master/LICENSE.md) file in this repository. That file always takes precedence over any license shown anywhere else.
 
-### [See the original mod repository](https://github.com/ZipeStudio/autojump-fix)
+[**See the original mod repository**](https://github.com/ZipeStudio/autojump-fix)

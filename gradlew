@@ -29,7 +29,7 @@
 #
 #           ksh Gradle
 #
-#       BusyAABB and similar reduced shells will NOT work, because this script
+#       Busybox and similar reduced shells will NOT work, because this script
 #       requires all of these POSIX shell features:
 #         * functions;
 #         * expansions «$var», «${var}», «${var:-default}», «${var+SET}»,

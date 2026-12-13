@@ -28,9 +28,6 @@ public class AJFAction {
     private static final double JUMP_HEIGHT_MARGIN = 0.05;
     private static final int MAX_JUMP_TICKS = 100;
 
-    private AJFAction() {
-    }
-
     public static boolean autojumpPlayer(LocalPlayer player, float dx, float dz, float blockJumpFactor) {
 
         if (!player.input.hasForwardImpulse()) return false;
@@ -38,7 +35,7 @@ public class AJFAction {
 
         Level world = getPlayerWorld(player);
 
-        double bpt = Mth.clamp(Math.sqrt((dx * dx) + (dz * dz)), 0.001, 0.8); // Current speed in blocks per tick; Clamped to reasonable values for aproximating next location
+        double bpt = Math.max(0.001, Math.min(0.8, Math.sqrt((dx * dx) + (dz * dz)))); // Current speed in blocks per tick; Clamped to reasonable values for aproximating next location
         if (bpt < 0.2) bpt *= 0.7; // Fixes ice + iron bar edge case
         AABB currentAABB = player.getBoundingBox();
         float yawRad = -player.getViewYRot(0) * (float) (Math.PI / 180);
@@ -57,12 +54,7 @@ public class AJFAction {
         double playerAngle = mcDeg2NormalDeg((yawRad * (-180 / Math.PI)));
         boolean axisAligned = Math.floorMod((int) playerAngle, 90) < 10 || Math.floorMod((int) playerAngle, 90) > 80;
 
-        float stepHeight =
-        //? if >=1.19.4 {
-        player.maxUpStep();
-        //?} else {
-        /*player.maxUpStep;
-        *///?}
+        float stepHeight = player.maxUpStep();
 
         List<int[]> columns = new ArrayList<>();
         for (int i = minX; i <= maxX; i++) {
@@ -170,12 +162,7 @@ public class AJFAction {
     }
 
     public static Level getPlayerWorld(LocalPlayer player) {
-
-        //? if >=1.20 {
         return player.level();
-        //?} else {
-        /*return player.level;
-        *///?}
     }
 
     public static double mcDeg2NormalDeg(double a) {
